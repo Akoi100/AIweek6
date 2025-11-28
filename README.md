@@ -252,8 +252,8 @@ This assignment demonstrates:
 
 ## 👥 Contributors
 
-[Your Name]  
-[Course]: AI Future Directions  
+[D'vock Tyronne Akoi]  
+[Course]: AI for Software Engineering 
 [Date]: November 28, 2025
 
 ---
@@ -265,3 +265,4 @@ This project is submitted as part of the AI Future Directions course assignment.
 ---
 
 **Submission**: GitHub Repository - https://github.com/Akoi100/AIweek6
+
